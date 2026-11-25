@@ -139,7 +139,8 @@ p { margin: 0 0 1em; }
 }
 
 /* Servicios */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.card { padding: 1.6rem !important; }
 .card {
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 2rem;
   transition: .3s ease; box-shadow: var(--shadow);

@@ -55,7 +55,8 @@ counters.forEach((c) => countIO.observe(c));
 
 // Fecha mínima = hoy
 const fecha = document.getElementById("fecha");
-fecha.min = new Date().toISOString().split("T")[0];
+const hoy = new Date();
+fecha.min = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}-${String(hoy.getDate()).padStart(2, "0")}`; // fecha local, no UTC
 
 // Formulario -> WhatsApp
 const form = document.getElementById("citaForm");

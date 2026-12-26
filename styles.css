@@ -257,3 +257,7 @@ p { margin: 0 0 1em; }
   .cta-inner { text-align: center; justify-content: center; }
   .form { padding: 1.5rem; }
 }
+
+/* Áreas táctiles más cómodas en enlaces de contacto */
+.topbar a, .info-list a { display: inline-block; padding: .3rem 0; }
+.footer-grid a:not(.brand) { padding: .2rem 0; }
